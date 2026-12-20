@@ -5,12 +5,12 @@
     "name": "DS用量",
     "description": "可以随时查看 DeepSeek 账户余额，应用每小时自动记录一笔余额。",
     "preview": [
-      "media/6476.png",
       "media/6478.png",
+      "media/6660.png",
       "media/6477.png"
     ],
     "icon": "media/6476.png",
-    "cover": "media/6536.png",
+    "cover": "media/6653.png",
     "author": [
       {
         "name": "sinmy",
@@ -21,24 +21,24 @@
   "links": [],
   "downloads": {
     "xmrw5": {
-      "version": "2.0.1",
-      "file_name": "downloads/DeepSeek用量-rw5-432x514-v2.0.1.rpk",
-      "versionCode": 23
+      "version": "2.2.2",
+      "file_name": "downloads/DS余额-rw5-432x514-v2.2.2.rpk",
+      "versionCode": 27
     },
     "xmrw6": {
-      "version": "2.0.1",
-      "file_name": "downloads/DeepSeek用量-rw6-432x514-v2.0.1.rpk",
-      "versionCode": 23
+      "version": "2.2.2",
+      "file_name": "downloads/DS余额-rw6-432x514-v2.2.2.rpk",
+      "versionCode": 27
     },
     "xmws4": {
-      "version": "2.0.1",
-      "file_name": "downloads/DeepSeek用量-s4-466x466-v2.0.1.rpk",
-      "versionCode": 23
+      "version": "2.2.2",
+      "file_name": "downloads/DS余额-s4-466x466-v2.2.2.rpk",
+      "versionCode": 27
     },
     "xmws3": {
-      "version": "2.0.1",
-      "file_name": "downloads/DeepSeek用量-s3-466x466-v2.0.1.rpk",
-      "versionCode": 23
+      "version": "2.2.2",
+      "file_name": "downloads/DS余额-s3-466x466-v2.2.2.rpk",
+      "versionCode": 27
     }
   },
   "ext": {}
