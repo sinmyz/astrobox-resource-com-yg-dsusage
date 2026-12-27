@@ -5,12 +5,13 @@
     "name": "DS用量",
     "description": "抬手就能看 DeepSeek 余额和用量。填一个 DeepSeek API Key 就能用。余额会直接显示在首页，也可以随时手动刷新；打开应用后每小时会自动记录一次，当天的记录和余额变化会显示在首页卡片里。余额日志只保存在手表本地，最多保留约 7 天。首页还能按当天消耗金额和价目表估算 token 用量。输入价、输出价和输入占比都可以在设置里修改。联网支持 eSIM / Wi-Fi 直连，也支持蓝牙经手机代理。",
     "preview": [
+      "media/6660.png",
+      "media/6475.png",
       "media/6478.png",
-      "media/6477.png",
-      "media/6660.png"
+      "media/6440.png"
     ],
-    "icon": "media/6467.png",
-    "cover": "media/7191.jpg",
+    "icon": "media/7311.webp",
+    "cover": "media/7314.jpg",
     "author": [
       {
         "name": "sinmy",
@@ -30,14 +31,14 @@
       "file_name": "downloads/DS余额-rw6-432x514-v2.2.2.rpk",
       "versionCode": 27
     },
-    "xmws4": {
-      "version": "2.2.2",
-      "file_name": "downloads/DS余额-s4-466x466-v2.2.2.rpk",
-      "versionCode": 27
-    },
     "xmws3": {
       "version": "2.2.2",
       "file_name": "downloads/DS余额-s3-466x466-v2.2.2.rpk",
+      "versionCode": 27
+    },
+    "xmws4": {
+      "version": "2.2.2",
+      "file_name": "downloads/DS余额-s4-466x466-v2.2.2.rpk",
       "versionCode": 27
     }
   },
